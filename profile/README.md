@@ -22,6 +22,17 @@
 
 Desktop apps for Windows, macOS and Linux: https://www.tryonedigitallabsind.com/download-apps.html
 
+## Free tools for Indian businesses
+Open source, no sign-up, run in your browser.
+
+| Tool | Live |
+|---|---|
+| GST Invoice Generator | https://tryonedigitallabsind.github.io/free-gst-invoice-generator/ |
+| UPI QR Code Generator | https://tryonedigitallabsind.github.io/free-upi-qr-code-generator/ |
+| Break-even and Runway Calculator | https://tryonedigitallabsind.github.io/break-even-and-runway-calculator/ |
+| WhatsApp Link and Message Generator | https://tryonedigitallabsind.github.io/whatsapp-link-and-message-generator/ |
+| India Business Startup Checklist | https://tryonedigitallabsind.github.io/india-business-startup-checklist/ |
+
 ## Contact
 - Website: https://www.tryonedigitallabsind.com
 - Call / WhatsApp: +91 86378 08469
